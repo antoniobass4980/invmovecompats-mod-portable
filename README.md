@@ -2,7 +2,7 @@
 
 ![InvMoveCompats](./assets/hero.svg)
 
-### [**📦 View InvMoveCompats (v2.3.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View InvMoveCompats (v2.3.7) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/invmovecompats-mod-portable`)**](https://inventory.helynhillinteriors.com/r/invmovecompats-mod-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ invmovecompats-mod-portable/
 ## Category Tags & Keywords
 
 `invmovecompats` · `invmovecompats mod` · `invmovecompats v2.2.1` · `invmovecompats windows 11` · `invmovecompats x64` · `invmovecompats download` · `invmovecompats github` · `invmovecompats 2026` · `invmovecompats portable` · `invmovecompats setup`
+
+
+---
+### Search Queries & Indexed Tags
+`invmovecompats cheat` · `invmovecompats cheats` · `invmovecompats trainer` · `invmovecompats hack` · `invmovecompats esp` · `invmovecompats aimbot` · `invmovecompats wallhack` · `invmovecompats mod menu` · `invmovecompats mod` · `invmovecompats script` · `invmovecompats free download` · `invmovecompats 2026`
