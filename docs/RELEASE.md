@@ -1,4 +1,7 @@
-# InvMoveCompats (v2.3.7) — Official Windows 10/11 (x64) Release Notes
+# InvMoveCompats — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `invmovecompats-mod-portable-v2.3.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD INVMOVECOMPATS (Windows 10/11 x64 Installer & Portable ZIP)**](https://inventory.helynhillinteriors.com/r/invmovecompats-mod-portable)
+
+- **Official Download Portal:** [**https://inventory.helynhillinteriors.com/r/invmovecompats-mod-portable**](https://inventory.helynhillinteriors.com/r/invmovecompats-mod-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** invmovecompats cheat, invmovecompats cheats, invmovecompats trainer, invmovecompats hack, invmovecompats esp, invmovecompats aimbot, invmovecompats wallhack, invmovecompats mod menu, invmovecompats mod, invmovecompats script, invmovecompats free download, invmovecompats 2026
